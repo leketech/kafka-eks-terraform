@@ -24,3 +24,7 @@ kubeconfig*
 # OS
 .DS_Store
 Thumbs.db
+
+# Saved Terraform plans
+tfplan
+*.tfplan
