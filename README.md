@@ -148,7 +148,7 @@ If you encounter credential errors, verify that:
 ### CI/CD Pipelines
 
 - **Terraform Plan**: Validates infrastructure changes on pull requests
-- **Terraform Apply**: Deploys infrastructure changes on push to main
+- **Terraform Apply**: Deploys infrastructure changes when started from the Actions tab
 - **Kafka Deploy**: Deploys Kafka resources after infrastructure is ready
 
 ## Documentation
